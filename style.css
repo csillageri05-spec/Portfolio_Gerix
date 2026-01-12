@@ -27,7 +27,7 @@ body{
   justify-content:space-between;
 }
 .site-header h1{margin:0;font-size:1.25rem}
-.main-nav a{margin-left:0.75rem;text-decoration:none;color:var(--accent)}
+.navigation a{margin-left:0.75rem;text-decoration:none;color:var(--accent)}
 
 .site-grid{
   display:grid;
