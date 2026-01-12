@@ -1,0 +1,90 @@
+:root{
+  --accent:#cc9d04;
+  --accent-dark:#a67f03;
+  --accent-light:#ffd858;
+  --muted:#595959;
+  --bg:#f8f8f8;
+  --card:#ffffff;
+  --gap:1.5rem;
+  --radius:16px;
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", "Arial";
+  background:var(--bg);
+  color:#1c2541;
+  line-height:1.45;
+}
+
+.site-header{
+  background:linear-gradient(90deg, var(--card), var(--accent-light));
+  padding:1rem 1.25rem;
+  border-bottom:2px solid var(--accent);
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+.site-header h1{margin:0;font-size:1.25rem}
+.main-nav a{margin-left:0.75rem;text-decoration:none;color:var(--accent)}
+
+.site-grid{
+  display:grid;
+  gap:var(--gap);
+  padding:1.25rem;
+  max-width:1100px;
+  margin:1rem auto;
+  grid-template-columns: 1fr;
+}
+
+@media(min-width:800px){
+  .site-grid{
+    grid-template-columns: 2fr 1fr;
+  }
+  .about{grid-column:1 / 2}
+  .media{grid-column:1 / 2}
+  .links{grid-column:2 / 3}
+  .contact{grid-column:2 / 3}
+}
+
+.card{
+  background:var(--card);
+  padding:1rem;
+  border-radius:var(--radius);
+  box-shadow:0 6px 18px rgba(15,30,80,0.06);
+}
+
+.gallery{
+  display:grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap:0.5rem;
+  margin-top:0.75rem;
+}
+.gallery img{
+  display:block;
+  width:100%;
+
+.text-muted{color:var(--muted);}
+
+
+.small{font-size:0.9rem;}
+
+.note{font-size:0.85rem;}
+  object-fit:cover;
+  border-radius:8px;
+}
+
+.video-preview{margin-top:0.75rem}
+.small{font-size:0.9rem;color:var(--muted)}
+.note{font-size:0.85rem;color:var(--muted)}
+.site-footer{padding:1rem;text-align:center;color:var(--muted);font-size:0.9rem}
+
+@media(max-width:480px){
+  .main-nav{display:flex;gap:0.5rem;flex-wrap:wrap}
+}
+#musics-list{
+  display:flex;
+  flex-direction:column;
+  gap:0.5rem;
+}
